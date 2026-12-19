@@ -1,6 +1,6 @@
 # Agent Wiki Hub Release Notes
 
-Generated: 2026-06-30
+Generated: 2026-12-19
 
 ## Summary
 
@@ -17,18 +17,18 @@ Generated: 2026-06-30
 - Source reviewer queue available: yes
 - Source reviewer human gates: 16
 - Source review session plan available: yes
-- Source review session selected reviews: 22
-- Source review session human gates: 13
+- Source review session selected reviews: 25
+- Source review session human gates: 16
 - Source review readiness matrix available: yes
-- Source review ready for collection: 22
-- Source review queued outside session: 13
+- Source review ready for collection: 25
+- Source review queued outside session: 10
 - Source review work orders available: yes
-- Source review work orders: 22
-- Source review work order human gates: 13
+- Source review work orders: 25
+- Source review work order human gates: 16
 - Source review post-import completed: no
 - Source review packet bundle available: yes
-- Source review packet entries: 22
-- Source review packet human gates: 13
+- Source review packet entries: 25
+- Source review packet human gates: 16
 - Source review packet audit passed: yes
 - Source review packet audit packets: 2
 - Source review packet audit issues: 0
@@ -61,7 +61,7 @@ Generated: 2026-06-30
 | metadata | PASS | 0 | 0 |
 | coverage | PASS | 0 | 0 |
 | links | PASS | 0 | 0 |
-| packs | PASS | 653 | 653 |
+| packs | PASS | 656 | 656 |
 | safety | PASS | 79 | 79 |
 | source_refresh_logs | PASS | 12 | 12 |
 | routing_cards | PASS | 0 | 0 |
@@ -89,19 +89,19 @@ No release warnings.
 
 | Package | Size | SHA-256 |
 | --- | ---: | --- |
-| `packs/agent-engineering-wiki.zip` | 92.5 KB | `a6ddf8915c10ddac...` |
+| `packs/agent-engineering-wiki.zip` | 92.5 KB | `adb3af66413c845c...` |
 | `packs/agent-wiki-hub-all.zip` | external final artifact | Self-referential package; compute final size and checksum after packing release-manifest.json. |
-| `packs/airdrop-agent-wiki.zip` | 74.7 KB | `e16c2074795b8789...` |
-| `packs/coding-agent-wiki.zip` | 83.1 KB | `1188f39f52b1b0e7...` |
-| `packs/content-agent-wiki.zip` | 60.1 KB | `8cab8af83fd7285e...` |
-| `packs/customs-agent-wiki.zip` | 79.5 KB | `1ba37f8ba67d2ade...` |
-| `packs/ecommerce-agent-wiki.zip` | 60.6 KB | `e3af19cf5f30120d...` |
-| `packs/finance-agent-wiki.zip` | 98.3 KB | `08525ccc6727217c...` |
-| `packs/health-agent-wiki.zip` | 51.7 KB | `78ca4bf363bb09b4...` |
-| `packs/legal-agent-wiki.zip` | 53.7 KB | `12f11b92b5ec4965...` |
-| `packs/nodeops-agent-wiki.zip` | 87.9 KB | `d58e64ca14e3e88e...` |
-| `packs/research-agent-wiki.zip` | 74.8 KB | `360ff7e83512cc54...` |
-| `packs/security-agent-wiki.zip` | 86.3 KB | `90d578500b7bc91b...` |
+| `packs/airdrop-agent-wiki.zip` | 74.7 KB | `43f79a71a7de3141...` |
+| `packs/coding-agent-wiki.zip` | 83.1 KB | `c7bf5a2cd7559f02...` |
+| `packs/content-agent-wiki.zip` | 60.1 KB | `7ea51ebd0a173776...` |
+| `packs/customs-agent-wiki.zip` | 79.5 KB | `e1fd3922831a9594...` |
+| `packs/ecommerce-agent-wiki.zip` | 60.6 KB | `d3ec75cc5cc0fb12...` |
+| `packs/finance-agent-wiki.zip` | 98.3 KB | `bfaf4739a1f3fb51...` |
+| `packs/health-agent-wiki.zip` | 51.7 KB | `a1946b5e52d5d07f...` |
+| `packs/legal-agent-wiki.zip` | 53.7 KB | `cbef8f676a386469...` |
+| `packs/nodeops-agent-wiki.zip` | 87.9 KB | `ddf0297a63c0e7e3...` |
+| `packs/research-agent-wiki.zip` | 74.8 KB | `2f28fa0f7429fbee...` |
+| `packs/security-agent-wiki.zip` | 86.3 KB | `c95b1c9502950f9d...` |
 
 ## Wiki Coverage
 
