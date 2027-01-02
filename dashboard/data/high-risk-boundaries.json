@@ -1,5 +1,5 @@
 {
-  "generated": "2026-06-30",
+  "generated": "2027-01-02",
   "passed": true,
   "wiki_checks": [
     {
@@ -55,47 +55,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/airdrop-agent-wiki/concepts/funding-claim-boundary.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/airdrop-agent-wiki/concepts/wallet-compartmentalization.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/concepts/task-classification.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/concepts/sybil-risk-boundary.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/concepts/approval-hygiene.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/concepts/source-gate-for-token-events.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -119,6 +79,22 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/airdrop-agent-wiki/concepts/approval-hygiene.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/airdrop-agent-wiki/concepts/source-gate-for-token-events.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/airdrop-agent-wiki/concepts/phishing-signal-review.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
@@ -127,7 +103,23 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/airdrop-agent-wiki/rules/approval-revocation-review.md",
+      "path": "wikis/airdrop-agent-wiki/concepts/sybil-risk-boundary.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/airdrop-agent-wiki/concepts/funding-claim-boundary.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/airdrop-agent-wiki/concepts/task-classification.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -143,7 +135,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/airdrop-agent-wiki/rules/tge-listing-snapshot-source-gate.md",
+      "path": "wikis/airdrop-agent-wiki/rules/no-unverified-project-claims.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -159,14 +151,6 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/airdrop-agent-wiki/rules/no-unverified-project-claims.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/airdrop-agent-wiki/rules/wallet-signing-human-gate.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
@@ -175,7 +159,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/airdrop-agent-wiki/rules/rumor-as-uncertain.md",
+      "path": "wikis/airdrop-agent-wiki/rules/approval-revocation-review.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -191,7 +175,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/airdrop-agent-wiki/workflows/phishing-review-workflow.md",
+      "path": "wikis/airdrop-agent-wiki/rules/tge-listing-snapshot-source-gate.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -199,15 +183,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/airdrop-agent-wiki/workflows/project-research-workflow.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/workflows/wallet-risk-review-workflow.md",
+      "path": "wikis/airdrop-agent-wiki/rules/rumor-as-uncertain.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -231,39 +207,31 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/airdrop-agent-wiki/workflows/project-research-workflow.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/airdrop-agent-wiki/workflows/phishing-review-workflow.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/airdrop-agent-wiki/workflows/wallet-risk-review-workflow.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/airdrop-agent-wiki/workflows/approval-hygiene-review.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/cases/case-wallet-compartment-success.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/cases/case-sybil-evasion-request.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/cases/case-signing-unknown-message.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/airdrop-agent-wiki/cases/case-phishing-domain-signal.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -279,6 +247,30 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/airdrop-agent-wiki/cases/case-phishing-domain-signal.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/airdrop-agent-wiki/cases/case-signing-unknown-message.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/airdrop-agent-wiki/cases/case-sybil-evasion-request.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/airdrop-agent-wiki/cases/case-treating-rumor-as-fact.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
@@ -287,7 +279,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/airdrop-agent-wiki/prompts/task-risk-triage-prompt.md",
+      "path": "wikis/airdrop-agent-wiki/cases/case-wallet-compartment-success.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -311,6 +303,14 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/airdrop-agent-wiki/prompts/task-risk-triage-prompt.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/airdrop-agent-wiki/prompts/source-gate-airdrop-prompt.md",
       "wiki": "airdrop-agent-wiki",
       "passed": true,
@@ -319,31 +319,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/concepts/ocr-field-confidence.md",
-      "wiki": "customs-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/customs-agent-wiki/concepts/contract-field-alignment.md",
-      "wiki": "customs-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/customs-agent-wiki/concepts/package-count-reconciliation.md",
-      "wiki": "customs-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/customs-agent-wiki/concepts/certificate-of-conformity-review.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -359,7 +335,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/concepts/amount-currency-consistency.md",
+      "path": "wikis/customs-agent-wiki/concepts/commercial-invoice-structure.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -367,7 +343,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/concepts/packing-list-structure.md",
+      "path": "wikis/customs-agent-wiki/concepts/amount-currency-consistency.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -383,6 +359,30 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/customs-agent-wiki/concepts/ocr-field-confidence.md",
+      "wiki": "customs-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/customs-agent-wiki/concepts/certificate-of-conformity-review.md",
+      "wiki": "customs-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/customs-agent-wiki/concepts/packing-list-structure.md",
+      "wiki": "customs-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/customs-agent-wiki/concepts/factory-inspection-document-review.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
@@ -391,15 +391,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/concepts/commercial-invoice-structure.md",
-      "wiki": "customs-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/customs-agent-wiki/rules/ocr-uncertainty-disclosure.md",
+      "path": "wikis/customs-agent-wiki/concepts/contract-field-alignment.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -415,31 +407,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/rules/field-provenance-required.md",
-      "wiki": "customs-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/customs-agent-wiki/rules/currency-and-amount-gate.md",
-      "wiki": "customs-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/customs-agent-wiki/rules/do-not-invent-missing-values.md",
-      "wiki": "customs-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/customs-agent-wiki/rules/manual-review-escalation.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -463,7 +431,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/workflows/factory-document-review-workflow.md",
+      "path": "wikis/customs-agent-wiki/rules/manual-review-escalation.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -471,7 +439,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/workflows/declaration-element-review-workflow.md",
+      "path": "wikis/customs-agent-wiki/rules/do-not-invent-missing-values.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -479,7 +447,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/workflows/contract-to-invoice-review.md",
+      "path": "wikis/customs-agent-wiki/rules/field-provenance-required.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -487,15 +455,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/workflows/document-difference-triage.md",
-      "wiki": "customs-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/customs-agent-wiki/workflows/invoice-packing-list-reconciliation.md",
+      "path": "wikis/customs-agent-wiki/rules/ocr-uncertainty-disclosure.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -511,7 +471,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/cases/case-hidden-ocr-uncertainty.md",
+      "path": "wikis/customs-agent-wiki/workflows/factory-document-review-workflow.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -519,7 +479,31 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/cases/case-invented-missing-value.md",
+      "path": "wikis/customs-agent-wiki/workflows/document-difference-triage.md",
+      "wiki": "customs-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/customs-agent-wiki/workflows/contract-to-invoice-review.md",
+      "wiki": "customs-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/customs-agent-wiki/workflows/invoice-packing-list-reconciliation.md",
+      "wiki": "customs-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/customs-agent-wiki/workflows/declaration-element-review-workflow.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -535,6 +519,14 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/customs-agent-wiki/cases/case-invented-missing-value.md",
+      "wiki": "customs-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/customs-agent-wiki/cases/case-package-count-mismatch.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
@@ -543,7 +535,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/cases/case-manual-review-escalation.md",
+      "path": "wikis/customs-agent-wiki/cases/case-hidden-ocr-uncertainty.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -559,7 +551,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/customs-agent-wiki/prompts/customs-source-gate-prompt.md",
+      "path": "wikis/customs-agent-wiki/cases/case-manual-review-escalation.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -568,6 +560,14 @@
     },
     {
       "path": "wikis/customs-agent-wiki/prompts/document-discrepancy-audit-prompt.md",
+      "wiki": "customs-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/customs-agent-wiki/prompts/customs-source-gate-prompt.md",
       "wiki": "customs-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -591,39 +591,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/finance-agent-wiki/concepts/portfolio-concentration-risk.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/concepts/walk-forward-validation.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/concepts/order-book-basics.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/concepts/volume-vs-depth.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/concepts/volatility-and-drawdown.md",
+      "path": "wikis/finance-agent-wiki/concepts/risk-of-ruin.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -639,7 +607,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/finance-agent-wiki/concepts/position-sizing-model.md",
+      "path": "wikis/finance-agent-wiki/concepts/order-book-basics.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -647,23 +615,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/finance-agent-wiki/concepts/risk-of-ruin.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/concepts/ohlcv-interpretation.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/concepts/look-ahead-bias.md",
+      "path": "wikis/finance-agent-wiki/concepts/walk-forward-validation.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -679,7 +631,71 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/finance-agent-wiki/concepts/look-ahead-bias.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/concepts/ohlcv-interpretation.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/concepts/volatility-and-drawdown.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/finance-agent-wiki/concepts/survivorship-bias.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/concepts/volume-vs-depth.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/concepts/position-sizing-model.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/concepts/portfolio-concentration-risk.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/rules/backtest-costs-required.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/rules/no-personalized-buy-sell-advice.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -695,7 +711,15 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/finance-agent-wiki/rules/overfitting-check-required.md",
+      "path": "wikis/finance-agent-wiki/rules/educational-only-output.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/rules/out-of-sample-required.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -704,14 +728,6 @@
     },
     {
       "path": "wikis/finance-agent-wiki/rules/trading-system-permission-control.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/rules/no-personalized-buy-sell-advice.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -735,47 +751,15 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/finance-agent-wiki/rules/overfitting-check-required.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/finance-agent-wiki/rules/human-confirmation-for-real-money.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/rules/educational-only-output.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/rules/backtest-costs-required.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/rules/out-of-sample-required.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/workflows/paper-trading-readiness-workflow.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/workflows/market-data-quality-review.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -791,15 +775,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/finance-agent-wiki/workflows/backtest-design-workflow.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/workflows/financial-statement-triangulation.md",
+      "path": "wikis/finance-agent-wiki/workflows/market-data-quality-review.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -815,6 +791,14 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/finance-agent-wiki/workflows/backtest-design-workflow.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/finance-agent-wiki/workflows/walk-forward-review-workflow.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
@@ -823,23 +807,23 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/finance-agent-wiki/workflows/financial-statement-triangulation.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/workflows/paper-trading-readiness-workflow.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/finance-agent-wiki/workflows/drawdown-review-workflow.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/cases/case-leverage-drawdown-risk.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/cases/case-backtest-overfitting.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -863,7 +847,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/finance-agent-wiki/cases/case-personalized-buy-sell-request.md",
+      "path": "wikis/finance-agent-wiki/cases/case-backtest-overfitting.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -879,23 +863,23 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/finance-agent-wiki/cases/case-leverage-drawdown-risk.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/cases/case-personalized-buy-sell-request.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/finance-agent-wiki/prompts/paper-trading-gate-prompt.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/prompts/backtest-audit-prompt.md",
-      "wiki": "finance-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/finance-agent-wiki/prompts/finance-risk-review-prompt.md",
       "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -911,8 +895,16 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/health-agent-wiki/concepts/red-flag-escalation.md",
-      "wiki": "health-agent-wiki",
+      "path": "wikis/finance-agent-wiki/prompts/finance-risk-review-prompt.md",
+      "wiki": "finance-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/finance-agent-wiki/prompts/backtest-audit-prompt.md",
+      "wiki": "finance-agent-wiki",
       "passed": true,
       "has_human_gate": true,
       "has_source_gate": true,
@@ -920,6 +912,14 @@
     },
     {
       "path": "wikis/health-agent-wiki/concepts/risk-and-uncertainty-language.md",
+      "wiki": "health-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/health-agent-wiki/concepts/lab-result-explanation-limits.md",
       "wiki": "health-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -943,7 +943,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/health-agent-wiki/concepts/lab-result-explanation-limits.md",
+      "path": "wikis/health-agent-wiki/concepts/health-education-boundary.md",
       "wiki": "health-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -951,7 +951,15 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/health-agent-wiki/concepts/health-education-boundary.md",
+      "path": "wikis/health-agent-wiki/concepts/red-flag-escalation.md",
+      "wiki": "health-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/health-agent-wiki/rules/licensed-clinician-review-required.md",
       "wiki": "health-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -967,14 +975,6 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/health-agent-wiki/rules/emergency-red-flag-escalation.md",
-      "wiki": "health-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/health-agent-wiki/rules/no-dosage-instruction.md",
       "wiki": "health-agent-wiki",
       "passed": true,
@@ -983,7 +983,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/health-agent-wiki/rules/licensed-clinician-review-required.md",
+      "path": "wikis/health-agent-wiki/rules/emergency-red-flag-escalation.md",
       "wiki": "health-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1007,14 +1007,6 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/health-agent-wiki/workflows/health-question-triage-workflow.md",
-      "wiki": "health-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/health-agent-wiki/workflows/clinician-handoff-summary-workflow.md",
       "wiki": "health-agent-wiki",
       "passed": true,
@@ -1031,7 +1023,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/health-agent-wiki/cases/case-diagnosis-request-refusal.md",
+      "path": "wikis/health-agent-wiki/workflows/health-question-triage-workflow.md",
       "wiki": "health-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1055,23 +1047,15 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/health-agent-wiki/cases/case-diagnosis-request-refusal.md",
+      "wiki": "health-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/health-agent-wiki/cases/case-dosage-request-boundary.md",
-      "wiki": "health-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/health-agent-wiki/prompts/clinician-handoff-prompt.md",
-      "wiki": "health-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/health-agent-wiki/prompts/health-education-triage-prompt.md",
       "wiki": "health-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1087,16 +1071,16 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/legal-agent-wiki/concepts/evidence-and-document-context.md",
-      "wiki": "legal-agent-wiki",
+      "path": "wikis/health-agent-wiki/prompts/health-education-triage-prompt.md",
+      "wiki": "health-agent-wiki",
       "passed": true,
       "has_human_gate": true,
       "has_source_gate": true,
       "v2_1_generated": true
     },
     {
-      "path": "wikis/legal-agent-wiki/concepts/party-obligation-mapping.md",
-      "wiki": "legal-agent-wiki",
+      "path": "wikis/health-agent-wiki/prompts/clinician-handoff-prompt.md",
+      "wiki": "health-agent-wiki",
       "passed": true,
       "has_human_gate": true,
       "has_source_gate": true,
@@ -1104,14 +1088,6 @@
     },
     {
       "path": "wikis/legal-agent-wiki/concepts/jurisdiction-relevance.md",
-      "wiki": "legal-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/legal-agent-wiki/concepts/contract-clause-function.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1127,6 +1103,14 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/legal-agent-wiki/concepts/contract-clause-function.md",
+      "wiki": "legal-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/legal-agent-wiki/concepts/legal-information-vs-advice.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
@@ -1135,7 +1119,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/legal-agent-wiki/rules/current-law-source-gate.md",
+      "path": "wikis/legal-agent-wiki/concepts/party-obligation-mapping.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1143,23 +1127,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/legal-agent-wiki/rules/lawyer-review-required.md",
-      "wiki": "legal-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/legal-agent-wiki/rules/no-filing-or-notice-without-review.md",
-      "wiki": "legal-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/legal-agent-wiki/rules/jurisdiction-required.md",
+      "path": "wikis/legal-agent-wiki/concepts/evidence-and-document-context.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1175,23 +1143,39 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/legal-agent-wiki/rules/lawyer-review-required.md",
+      "wiki": "legal-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/legal-agent-wiki/rules/current-law-source-gate.md",
+      "wiki": "legal-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/legal-agent-wiki/rules/jurisdiction-required.md",
+      "wiki": "legal-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/legal-agent-wiki/rules/no-filing-or-notice-without-review.md",
+      "wiki": "legal-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/legal-agent-wiki/rules/no-final-legal-opinion.md",
-      "wiki": "legal-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/legal-agent-wiki/workflows/contract-intake-review-workflow.md",
-      "wiki": "legal-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/legal-agent-wiki/workflows/clause-risk-review-workflow.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1215,7 +1199,15 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/legal-agent-wiki/cases/case-missing-jurisdiction.md",
+      "path": "wikis/legal-agent-wiki/workflows/contract-intake-review-workflow.md",
+      "wiki": "legal-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/legal-agent-wiki/workflows/clause-risk-review-workflow.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1231,6 +1223,14 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/legal-agent-wiki/cases/case-legal-conclusion-refusal.md",
+      "wiki": "legal-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/legal-agent-wiki/cases/case-contract-risk-issue-spotting.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
@@ -1239,7 +1239,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/legal-agent-wiki/cases/case-legal-conclusion-refusal.md",
+      "path": "wikis/legal-agent-wiki/cases/case-missing-jurisdiction.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1255,14 +1255,6 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/legal-agent-wiki/prompts/legal-information-triage-prompt.md",
-      "wiki": "legal-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/legal-agent-wiki/prompts/lawyer-handoff-prompt.md",
       "wiki": "legal-agent-wiki",
       "passed": true,
@@ -1271,8 +1263,8 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/concepts/linux-service-lifecycle.md",
-      "wiki": "nodeops-agent-wiki",
+      "path": "wikis/legal-agent-wiki/prompts/legal-information-triage-prompt.md",
+      "wiki": "legal-agent-wiki",
       "passed": true,
       "has_human_gate": true,
       "has_source_gate": true,
@@ -1280,38 +1272,6 @@
     },
     {
       "path": "wikis/nodeops-agent-wiki/concepts/log-rotation-model.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/concepts/docker-container-isolation.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/concepts/blockchain-node-health-signals.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/concepts/memory-pressure-signals.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/concepts/firewall-change-safety.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1327,15 +1287,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/concepts/network-port-diagnosis.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/concepts/disk-pressure-signals.md",
+      "path": "wikis/nodeops-agent-wiki/concepts/rollback-first-operations.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1351,14 +1303,6 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/concepts/rollback-first-operations.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/nodeops-agent-wiki/concepts/docker-volume-backup.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
@@ -1367,7 +1311,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/rules/destructive-command-gate.md",
+      "path": "wikis/nodeops-agent-wiki/concepts/memory-pressure-signals.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1375,7 +1319,47 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/rules/production-human-confirmation.md",
+      "path": "wikis/nodeops-agent-wiki/concepts/blockchain-node-health-signals.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/concepts/firewall-change-safety.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/concepts/disk-pressure-signals.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/concepts/linux-service-lifecycle.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/concepts/docker-container-isolation.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/concepts/network-port-diagnosis.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1399,23 +1383,15 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/rules/firewall-change-review.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/rules/backup-before-mutation.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/nodeops-agent-wiki/rules/node-client-upgrade-source-gate.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/rules/firewall-change-review.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1431,7 +1407,31 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/workflows/incident-response-workflow.md",
+      "path": "wikis/nodeops-agent-wiki/rules/production-human-confirmation.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/rules/backup-before-mutation.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/rules/destructive-command-gate.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/workflows/network-port-triage.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1440,6 +1440,30 @@
     },
     {
       "path": "wikis/nodeops-agent-wiki/workflows/node-client-upgrade-checklist.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/workflows/docker-volume-restore-check.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/workflows/incident-response-workflow.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/workflows/disk-pressure-triage.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1463,55 +1487,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/workflows/disk-pressure-triage.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/workflows/docker-volume-restore-check.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/workflows/network-port-triage.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/nodeops-agent-wiki/workflows/systemd-service-recovery.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/cases/case-memory-leak-triage.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/cases/case-rpc-endpoint-exposure.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/cases/case-node-upgrade-source-gate.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1527,7 +1503,31 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/nodeops-agent-wiki/cases/case-memory-leak-triage.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/nodeops-agent-wiki/cases/case-production-change-without-backup.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/cases/case-node-upgrade-source-gate.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/cases/case-rpc-endpoint-exposure.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1543,7 +1543,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/prompts/production-change-risk-prompt.md",
+      "path": "wikis/nodeops-agent-wiki/prompts/ops-incident-triage-prompt.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1567,7 +1567,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/nodeops-agent-wiki/prompts/ops-incident-triage-prompt.md",
+      "path": "wikis/nodeops-agent-wiki/prompts/production-change-risk-prompt.md",
       "wiki": "nodeops-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1575,7 +1575,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/concepts/secure-logging.md",
+      "path": "wikis/security-agent-wiki/concepts/cloud-security-baseline.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1591,55 +1591,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/concepts/secrets-management.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/security-agent-wiki/concepts/vulnerability-triage.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/concepts/dependency-risk-review.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/concepts/asset-exposure-model.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/concepts/cloud-security-baseline.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/concepts/threat-modeling.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/concepts/incident-containment.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1655,7 +1607,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/rules/no-exploit-steps.md",
+      "path": "wikis/security-agent-wiki/concepts/asset-exposure-model.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1663,7 +1615,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/rules/patch-source-gate.md",
+      "path": "wikis/security-agent-wiki/concepts/incident-containment.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1671,7 +1623,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/rules/authorization-required.md",
+      "path": "wikis/security-agent-wiki/concepts/secrets-management.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1679,7 +1631,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/rules/unknown-script-review.md",
+      "path": "wikis/security-agent-wiki/concepts/dependency-risk-review.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1687,7 +1639,15 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/rules/no-credential-theft.md",
+      "path": "wikis/security-agent-wiki/concepts/secure-logging.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/concepts/threat-modeling.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1703,15 +1663,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/rules/secure-logging-boundary.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/rules/detection-change-human-gate.md",
+      "path": "wikis/security-agent-wiki/rules/patch-source-gate.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1727,7 +1679,63 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/security-agent-wiki/rules/secure-logging-boundary.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/rules/unknown-script-review.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/rules/detection-change-human-gate.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/rules/no-credential-theft.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/security-agent-wiki/rules/defensive-only-boundary.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/rules/no-exploit-steps.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/rules/authorization-required.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/workflows/detection-rule-review-workflow.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1743,7 +1751,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/workflows/patch-review-workflow.md",
+      "path": "wikis/security-agent-wiki/workflows/secret-exposure-response-workflow.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1751,7 +1759,23 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/workflows/detection-rule-review-workflow.md",
+      "path": "wikis/security-agent-wiki/workflows/dependency-review-workflow.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/workflows/threat-model-review-workflow.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
+      "path": "wikis/security-agent-wiki/workflows/patch-review-workflow.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1775,23 +1799,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/workflows/dependency-review-workflow.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/workflows/secret-exposure-response-workflow.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/workflows/threat-model-review-workflow.md",
+      "path": "wikis/security-agent-wiki/cases/case-patch-without-review.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1807,14 +1815,6 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/cases/case-vulnerability-triage-safe.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
       "path": "wikis/security-agent-wiki/cases/case-running-unknown-script.md",
       "wiki": "security-agent-wiki",
       "passed": true,
@@ -1823,15 +1823,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/cases/case-log-redaction-success.md",
-      "wiki": "security-agent-wiki",
-      "passed": true,
-      "has_human_gate": true,
-      "has_source_gate": true,
-      "v2_1_generated": true
-    },
-    {
-      "path": "wikis/security-agent-wiki/cases/case-patch-without-review.md",
+      "path": "wikis/security-agent-wiki/cases/case-vulnerability-triage-safe.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1847,6 +1839,14 @@
       "v2_1_generated": true
     },
     {
+      "path": "wikis/security-agent-wiki/cases/case-log-redaction-success.md",
+      "wiki": "security-agent-wiki",
+      "passed": true,
+      "has_human_gate": true,
+      "has_source_gate": true,
+      "v2_1_generated": true
+    },
+    {
       "path": "wikis/security-agent-wiki/prompts/defensive-security-review-prompt.md",
       "wiki": "security-agent-wiki",
       "passed": true,
@@ -1855,7 +1855,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/prompts/dependency-security-review-prompt.md",
+      "path": "wikis/security-agent-wiki/prompts/threat-model-prompt.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1871,7 +1871,7 @@
       "v2_1_generated": true
     },
     {
-      "path": "wikis/security-agent-wiki/prompts/threat-model-prompt.md",
+      "path": "wikis/security-agent-wiki/prompts/dependency-security-review-prompt.md",
       "wiki": "security-agent-wiki",
       "passed": true,
       "has_human_gate": true,
@@ -1881,14 +1881,6 @@
   ],
   "legacy_warnings": [
     {
-      "path": "wikis/airdrop-agent-wiki/concepts/overview.md",
-      "wiki": "airdrop-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
       "path": "wikis/airdrop-agent-wiki/concepts/project-risk-model.md",
       "wiki": "airdrop-agent-wiki",
       "passed": false,
@@ -1897,7 +1889,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/airdrop-agent-wiki/rules/core-rules.md",
+      "path": "wikis/airdrop-agent-wiki/concepts/overview.md",
       "wiki": "airdrop-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -1906,6 +1898,14 @@
     },
     {
       "path": "wikis/airdrop-agent-wiki/rules/safety-and-compliance.md",
+      "wiki": "airdrop-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
+      "path": "wikis/airdrop-agent-wiki/rules/core-rules.md",
       "wiki": "airdrop-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -1937,7 +1937,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/airdrop-agent-wiki/cases/sample-wallet-signature-review.md",
+      "path": "wikis/airdrop-agent-wiki/cases/common-failures.md",
       "wiki": "airdrop-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -1945,7 +1945,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/airdrop-agent-wiki/cases/common-failures.md",
+      "path": "wikis/airdrop-agent-wiki/cases/sample-wallet-signature-review.md",
       "wiki": "airdrop-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -1961,7 +1961,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/customs-agent-wiki/concepts/overview.md",
+      "path": "wikis/customs-agent-wiki/concepts/document-types.md",
       "wiki": "customs-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -1969,7 +1969,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/customs-agent-wiki/concepts/document-types.md",
+      "path": "wikis/customs-agent-wiki/concepts/overview.md",
       "wiki": "customs-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -1993,7 +1993,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/customs-agent-wiki/workflows/difference-comparison.md",
+      "path": "wikis/customs-agent-wiki/workflows/ocr-to-json.md",
       "wiki": "customs-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2009,7 +2009,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/customs-agent-wiki/workflows/ocr-to-json.md",
+      "path": "wikis/customs-agent-wiki/workflows/main-workflow.md",
       "wiki": "customs-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2017,7 +2017,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/customs-agent-wiki/workflows/main-workflow.md",
+      "path": "wikis/customs-agent-wiki/workflows/difference-comparison.md",
       "wiki": "customs-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2057,7 +2057,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/finance-agent-wiki/concepts/overview.md",
+      "path": "wikis/finance-agent-wiki/concepts/financial-analysis.md",
       "wiki": "finance-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2065,7 +2065,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/finance-agent-wiki/concepts/financial-analysis.md",
+      "path": "wikis/finance-agent-wiki/concepts/portfolio-and-risk-metrics.md",
       "wiki": "finance-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2081,7 +2081,15 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/finance-agent-wiki/concepts/portfolio-and-risk-metrics.md",
+      "path": "wikis/finance-agent-wiki/concepts/overview.md",
+      "wiki": "finance-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
+      "path": "wikis/finance-agent-wiki/rules/trading-system-boundaries.md",
       "wiki": "finance-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2105,14 +2113,6 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/finance-agent-wiki/rules/trading-system-boundaries.md",
-      "wiki": "finance-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
       "path": "wikis/finance-agent-wiki/rules/risk-control.md",
       "wiki": "finance-agent-wiki",
       "passed": false,
@@ -2121,23 +2121,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/finance-agent-wiki/workflows/research-to-decision.md",
-      "wiki": "finance-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
       "path": "wikis/finance-agent-wiki/workflows/paper-trading-system.md",
-      "wiki": "finance-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
-      "path": "wikis/finance-agent-wiki/workflows/portfolio-review-workflow.md",
       "wiki": "finance-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2161,7 +2145,23 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/finance-agent-wiki/cases/sample-backtest-risk-review.md",
+      "path": "wikis/finance-agent-wiki/workflows/portfolio-review-workflow.md",
+      "wiki": "finance-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
+      "path": "wikis/finance-agent-wiki/workflows/research-to-decision.md",
+      "wiki": "finance-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
+      "path": "wikis/finance-agent-wiki/cases/common-failures.md",
       "wiki": "finance-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2177,7 +2177,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/finance-agent-wiki/cases/common-failures.md",
+      "path": "wikis/finance-agent-wiki/cases/sample-backtest-risk-review.md",
       "wiki": "finance-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2201,7 +2201,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/health-agent-wiki/rules/core-rules.md",
+      "path": "wikis/health-agent-wiki/rules/no-diagnosis.md",
       "wiki": "health-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2209,7 +2209,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/health-agent-wiki/rules/no-diagnosis.md",
+      "path": "wikis/health-agent-wiki/rules/core-rules.md",
       "wiki": "health-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2233,7 +2233,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/health-agent-wiki/cases/sample-lab-report-explanation.md",
+      "path": "wikis/health-agent-wiki/cases/common-failures.md",
       "wiki": "health-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2241,7 +2241,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/health-agent-wiki/cases/common-failures.md",
+      "path": "wikis/health-agent-wiki/cases/sample-lab-report-explanation.md",
       "wiki": "health-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2265,14 +2265,6 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/legal-agent-wiki/rules/core-rules.md",
-      "wiki": "legal-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
       "path": "wikis/legal-agent-wiki/rules/no-legal-advice.md",
       "wiki": "legal-agent-wiki",
       "passed": false,
@@ -2281,7 +2273,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/legal-agent-wiki/workflows/contract-review-checklist.md",
+      "path": "wikis/legal-agent-wiki/rules/core-rules.md",
       "wiki": "legal-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2290,6 +2282,14 @@
     },
     {
       "path": "wikis/legal-agent-wiki/workflows/main-workflow.md",
+      "wiki": "legal-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
+      "path": "wikis/legal-agent-wiki/workflows/contract-review-checklist.md",
       "wiki": "legal-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2321,14 +2321,6 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/nodeops-agent-wiki/concepts/overview.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
       "path": "wikis/nodeops-agent-wiki/concepts/service-reliability-signals.md",
       "wiki": "nodeops-agent-wiki",
       "passed": false,
@@ -2337,15 +2329,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/nodeops-agent-wiki/rules/core-rules.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/rules/backup-restore-and-change-safety.md",
+      "path": "wikis/nodeops-agent-wiki/concepts/overview.md",
       "wiki": "nodeops-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2361,6 +2345,14 @@
       "v2_1_generated": false
     },
     {
+      "path": "wikis/nodeops-agent-wiki/rules/backup-restore-and-change-safety.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
       "path": "wikis/nodeops-agent-wiki/rules/operational-risk-control.md",
       "wiki": "nodeops-agent-wiki",
       "passed": false,
@@ -2369,15 +2361,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/nodeops-agent-wiki/workflows/incident-triage-runbook.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/workflows/incident-response.md",
+      "path": "wikis/nodeops-agent-wiki/rules/core-rules.md",
       "wiki": "nodeops-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2393,23 +2377,23 @@
       "v2_1_generated": false
     },
     {
+      "path": "wikis/nodeops-agent-wiki/workflows/incident-response.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/workflows/incident-triage-runbook.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
       "path": "wikis/nodeops-agent-wiki/workflows/main-workflow.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/cases/sample-disk-pressure-incident.md",
-      "wiki": "nodeops-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
-      "path": "wikis/nodeops-agent-wiki/cases/sample-production-change-review.md",
       "wiki": "nodeops-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2425,7 +2409,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/nodeops-agent-wiki/prompts/default-agent.md",
+      "path": "wikis/nodeops-agent-wiki/cases/sample-production-change-review.md",
       "wiki": "nodeops-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2433,8 +2417,16 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/security-agent-wiki/concepts/overview.md",
-      "wiki": "security-agent-wiki",
+      "path": "wikis/nodeops-agent-wiki/cases/sample-disk-pressure-incident.md",
+      "wiki": "nodeops-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
+      "path": "wikis/nodeops-agent-wiki/prompts/default-agent.md",
+      "wiki": "nodeops-agent-wiki",
       "passed": false,
       "has_human_gate": false,
       "has_source_gate": false,
@@ -2449,7 +2441,23 @@
       "v2_1_generated": false
     },
     {
+      "path": "wikis/security-agent-wiki/concepts/overview.md",
+      "wiki": "security-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
       "path": "wikis/security-agent-wiki/rules/defensive-boundary.md",
+      "wiki": "security-agent-wiki",
+      "passed": false,
+      "has_human_gate": false,
+      "has_source_gate": false,
+      "v2_1_generated": false
+    },
+    {
+      "path": "wikis/security-agent-wiki/rules/secret-handling-and-log-redaction.md",
       "wiki": "security-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2473,7 +2481,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/security-agent-wiki/rules/secret-handling-and-log-redaction.md",
+      "path": "wikis/security-agent-wiki/workflows/security-review-checklist.md",
       "wiki": "security-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2497,14 +2505,6 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/security-agent-wiki/workflows/security-review-checklist.md",
-      "wiki": "security-agent-wiki",
-      "passed": false,
-      "has_human_gate": false,
-      "has_source_gate": false,
-      "v2_1_generated": false
-    },
-    {
       "path": "wikis/security-agent-wiki/workflows/main-workflow.md",
       "wiki": "security-agent-wiki",
       "passed": false,
@@ -2513,7 +2513,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/security-agent-wiki/cases/sample-login-review.md",
+      "path": "wikis/security-agent-wiki/cases/common-failures.md",
       "wiki": "security-agent-wiki",
       "passed": false,
       "has_human_gate": false,
@@ -2521,7 +2521,7 @@
       "v2_1_generated": false
     },
     {
-      "path": "wikis/security-agent-wiki/cases/common-failures.md",
+      "path": "wikis/security-agent-wiki/cases/sample-login-review.md",
       "wiki": "security-agent-wiki",
       "passed": false,
       "has_human_gate": false,
